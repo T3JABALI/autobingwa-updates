@@ -1,7 +1,16 @@
 {
-  "versionName": "1.6.90",
-  "versionCode": 20,
-  "apkUrl": "https://github.com/T3JABALI/autobingwa-updates/releases/download/v1.6.90/AutoBingwa-1.6.90.apk",
-  "sha256": "b92dcdf15594722f72ed1c8c3c0933a21348ffa0e463ebadab57cdda95e9fc8e",
-  "mandatory": false
+  "versionName": "1.6.999",
+  "versionCode": 21,
+  "apkUrl": "https://github.com/T3JABALI/autobingwa-updates/releases/download/v1.6.999/AutoBingwa-1.6.999.apk",
+  "sha256": "f064dd8522a567b8bfd23540745e129055c7897845dd77a5a0b9ec01e9476f78",
+  "mandatory": false,
+  "notes": [
+    "SiteLink: Customers can now buy your plans online from your own store link. Each paid order arrives in the app as a transaction and is processed like a normal payment.",
+    "Samsung A16 and A17: Payments now process smoothly on these phones, with no workarounds needed.",
+    "Referral Dashboard: Refer other agents and earn unlimited tokens. Track the people you referred and your rewards in one place.",
+    "New Safaricom success message: The app now recognizes Safaricom's new confirmation (\"You have successfully recommended ... to 07xx\") as a success. It is no longer mistaken for a failure, so there is no wrong fallback and no failed message sent to the customer.",
+    "AutoBingwa Portal: View and manage your transactions remotely from any browser, without holding the phone.",
+    "AB Connect: Pair several phones to one account and manage them together.",
+    "Background processing: Payments are processed by a background engine that does not depend on the app screen, so processing continues when the app is closed or the screen is off."
+  ]
 }
