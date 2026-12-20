@@ -1,15 +1,19 @@
 {
-  "versionName": "1.7.100",
-  "versionCode": 24,
-  "apkUrl": "https://github.com/T3JABALI/autobingwa-updates/releases/download/v1.7.100/AutoBingwa-1.7.100.apk",
-  "sha256": "a0c2a7bfb55a2f39e67ad891552fb6a1dd29f9e7fbe13d8adfacf125b7a3b1ce",
+  "versionName": "1.7.200",
+  "versionCode": 26,
+  "apkUrl": "https://github.com/T3JABALI/autobingwa-updates/releases/download/v1.7.200/AutoBingwa-1.7.200.apk",
+  "sha256": "389a6689c30b1a81be27ddd4f21f26dcee6b07013f2b824d33782b20f900365e",
   "mandatory": false,
   "notes": [
-    "Bug fixes: Many small problems were fixed across the app, so everyday use is smoother and more reliable.",
-    "AB Connect: Connect phones now receive and execute jobs more reliably, so payments sent through AB Connect are picked up and processed without delay.",
-    "Quick Mode: USSD requests are now processed much faster. Offers are sent through in far less time, so customers wait less for their bundles.",
-    "SiteLink: Improved and more stable. Customers can buy your plans from your store link, and each paid order is processed like a normal payment.",
-    "Portal: Faster and more dependable. View and manage your transactions from any browser, even when you are away from the phone.",
-    "Stable performance on high traffic: The app now stays steady when many payments arrive at once. The queue keeps moving, stuck requests no longer hold up the next customers, and busy periods are handled smoothly."
+    "SiteLink: Your customers get an instant payment prompt on your store link, and the money is delivered the moment they pay.",
+    "Bulk SMS: Send a message to up to 1 million clients at once, from your own customer book or pasted numbers.",
+    "Your own Sender ID: Request a sender name for your business right from the app, so customers see your brand on every text.",
+    "Themes: A new appearance with light and dark styles.",
+    "Auto replies: Send automatic customer replies using your SMS credit.",
+    "Faster processing: Transactions now go through quickly even on a weak network.",
+    "Reminders: Get a ringing or vibrating alarm when airtime is low, tokens are low, your unlimited plan is about to end or has ended, or when accessibility is switched off.",
+    "Paybill: Paybill messages are now processed too.",
+    "Analytics: A new page to track your sales, airtime used and performance.",
+    "Smoother lists: Transactions load faster, and selecting and deleting many at once is quicker."
   ]
 }
