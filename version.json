@@ -1,19 +1,16 @@
 {
-  "versionName": "1.7.200",
-  "versionCode": 26,
-  "apkUrl": "https://github.com/T3JABALI/autobingwa-updates/releases/download/v1.7.200/AutoBingwa-1.7.200.apk",
-  "sha256": "389a6689c30b1a81be27ddd4f21f26dcee6b07013f2b824d33782b20f900365e",
-  "mandatory": false,
+  "versionName": "1.7.220",
+  "versionCode": 28,
+  "apkUrl": "https://github.com/T3JABALI/autobingwa-updates/releases/download/v1.7.220/AutoBingwa-1.7.220.apk",
+  "sha256": "4de8af0a42dc5374f9f65a20c62b345dc651daa4b189ee14786230b173da3eb7",
   "notes": [
-    "SiteLink: Your customers get an instant payment prompt on your store link, and the money is delivered the moment they pay.",
-    "Bulk SMS: Send a message to up to 1 million clients at once, from your own customer book or pasted numbers.",
-    "Your own Sender ID: Request a sender name for your business right from the app, so customers see your brand on every text.",
-    "Themes: A new appearance with light and dark styles.",
-    "Auto replies: Send automatic customer replies using your SMS credit.",
-    "Faster processing: Transactions now go through quickly even on a weak network.",
-    "Reminders: Get a ringing or vibrating alarm when airtime is low, tokens are low, your unlimited plan is about to end or has ended, or when accessibility is switched off.",
-    "Paybill: Paybill messages are now processed too.",
-    "Analytics: A new page to track your sales, airtime used and performance.",
-    "Smoother lists: Transactions load faster, and selecting and deleting many at once is quicker."
-  ]
+    "Bulk SMS: send promotional messages to many customers at once",
+    "Faster USSD processing: payments are handled more quickly",
+    "Sitelink: your own link where customers can buy your offers",
+    "Reminders page: keep track of your reminders in one place",
+    "Connect dashboard: a clearer view of your AutoBingwa Connect activity",
+    "Portal fixes: smoother and more reliable portal experience",
+    "Bug fixes and general stability improvements"
+  ],
+  "mandatory": false
 }
