@@ -1,16 +1,15 @@
 {
-  "versionName": "1.7.220",
-  "versionCode": 28,
-  "apkUrl": "https://github.com/T3JABALI/autobingwa-updates/releases/download/v1.7.220/AutoBingwa-1.7.220.apk",
-  "sha256": "4de8af0a42dc5374f9f65a20c62b345dc651daa4b189ee14786230b173da3eb7",
+  "versionCode": 29,
+  "versionName": "1.7.230",
+  "apkUrl": "https://github.com/T3JABALI/autobingwa-updates/releases/download/v1.7.230/AutoBingwa-1.7.230.apk",
+  "sha256": "30b4ac05d4cb04ce7b67baa9013eedf8b0dab37d592da536f83616c98e289b79",
   "notes": [
-    "Bulk SMS: send promotional messages to many customers at once",
-    "Faster USSD processing: payments are handled more quickly",
-    "Sitelink: your own link where customers can buy your offers",
-    "Reminders page: keep track of your reminders in one place",
-    "Connect dashboard: a clearer view of your AutoBingwa Connect activity",
-    "Portal fixes: smoother and more reliable portal experience",
-    "Bug fixes and general stability improvements"
+    "📲 Get SmartPlans at different prices",
+    "⚡ Quicker USSD, so your customers wait less",
+    "🎯 Smoother advanced mode for *180# and *544# offers",
+    "🔁 Auto retry now respects your on/off setting",
+    "🚦 One waiting backup offer no longer holds up other payments",
+    "🛠️ Bug fixes for a steadier app"
   ],
   "mandatory": false
 }
