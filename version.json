@@ -1,16 +1,8 @@
 {
-  "versionCode": 32,
-  "versionName": "1.7.300",
-  "apkUrl": "https://github.com/T3JABALI/autobingwa-updates/releases/download/v1.7.300/AutoBingwa-1.7.300.apk",
-  "sha256": "32fd29d6e1c2a2d938e89b82dfa802f4a86c2c027897c80a441907c2dee0e9be",
-  "notes": [
-    "📈 Money vs Airtime graph is now available on the Home screen",
-    "💬 AutoReply on each offer: set a different message for every offer, so customers get a reply that matches what they bought",
-    "👋 AutoReply for new clients: welcome first-time customers automatically and make a good first impression",
-    "⏰ Offer messages on a time window: send messages about your offers during the hours you choose",
-    "🔔 Win back quiet clients: send a message to customers who haven't used the app for more than 5 days",
-    "🤖 AutoBot: follows up with clients who got a purchase failed error, so they aren't left waiting",
-    "⚡ Smoother flow: moving around and processing transactions feels easier and cleaner"
-  ],
+  "versionCode": 35,
+  "versionName": "1.7.350",
+  "apkUrl": "https://github.com/T3JABALI/autobingwa-updates/releases/download/v1.7.350/AutoBingwa-1.7.350.apk",
+  "sha256": "67ff96da00eb8a1d0d932d00b4dcbec3970a4f09ff8428113e3d9ce7c6564f22",
+  "notes": [],
   "mandatory": false
 }
